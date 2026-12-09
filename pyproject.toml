@@ -18,16 +18,16 @@ dependencies = [
 
 [project.optional-dependencies]
 ml = [
-  "cryptography>=46,<51",
+  "cryptography>=46,<52",
   "joblib>=1.4,<2",
   "scikit-learn>=1.5,<2",
 ]
 release-evidence = [
-  "cryptography>=46,<51",
+  "cryptography>=46,<52",
 ]
 dev = [
   "build>=1.2,<2",
-  "cryptography>=46,<51",
+  "cryptography>=46,<52",
   "hypothesis>=6.112,<7",
   "joblib>=1.4,<2",
   "mypy>=1.11,<3",
